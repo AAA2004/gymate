@@ -1,0 +1,60 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bgGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(800 360) rotate(90) scale(520 760)">
+      <stop stop-color="#303030"/>
+      <stop offset="0.55" stop-color="#181818"/>
+      <stop offset="1" stop-color="#090909"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="620" y1="120" x2="980" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8DF93"/>
+      <stop offset="0.4" stop-color="#D8AD55"/>
+      <stop offset="0.7" stop-color="#B9832E"/>
+      <stop offset="1" stop-color="#F2D17B"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="1600" height="900" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feOffset dx="0" dy="16"/>
+      <feGaussianBlur stdDeviation="14"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.00 0 0 0 0 0.00 0 0 0 0 0.00 0 0 0 0.55 0"/>
+    </filter>
+    <filter id="softShadow" x="0" y="0" width="1600" height="900" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feOffset dx="0" dy="8"/>
+      <feGaussianBlur stdDeviation="10"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.00 0 0 0 0 0.00 0 0 0 0 0.00 0 0 0 0.45 0"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="#070707"/>
+  <rect width="1600" height="900" fill="url(#bgGlow)"/>
+  <g opacity="0.08" stroke="#D8AD55">
+    <circle cx="800" cy="360" r="120"/>
+    <circle cx="800" cy="360" r="170"/>
+    <circle cx="800" cy="360" r="220"/>
+    <circle cx="800" cy="360" r="270"/>
+    <circle cx="800" cy="360" r="320"/>
+    <circle cx="800" cy="360" r="370"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <g stroke="url(#gold)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M636 258H964" stroke-width="22"/>
+      <path d="M620 222L598 292" stroke-width="26"/>
+      <path d="M588 236L572 280" stroke-width="18"/>
+      <path d="M555 248L545 270" stroke-width="12"/>
+      <path d="M980 222L1002 292" stroke-width="26"/>
+      <path d="M1012 236L1028 280" stroke-width="18"/>
+      <path d="M1045 248L1055 270" stroke-width="12"/>
+
+      <circle cx="800" cy="185" r="34" fill="url(#gold)" stroke="none"/>
+      <path d="M708 214C728 262 770 288 800 288C830 288 872 262 892 214" stroke-width="18"/>
+      <path d="M718 256C760 306 778 362 792 442" stroke-width="18"/>
+      <path d="M882 256C840 306 822 362 808 442" stroke-width="18"/>
+      <path d="M646 236C650 390 720 502 808 498C896 494 951 388 954 236" stroke-width="14"/>
+      <path d="M802 438C788 520 756 576 704 620" stroke-width="14"/>
+      <path d="M826 448C814 528 786 594 748 650" stroke-width="10"/>
+    </g>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <text x="800" y="745" text-anchor="middle" font-size="116" font-weight="800" letter-spacing="4" fill="url(#gold)" font-family="Arial, Helvetica, sans-serif">GYMATE</text>
+  </g>
+</svg>

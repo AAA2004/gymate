@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "911308012",
+    "project_id": "gymate-d7a6d",
+    "storage_bucket": "gymate-d7a6d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:911308012:android:2a7dcede80a2821b50a1c9",
+        "android_client_info": {
+          "package_name": "com.example.gymate_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtkw72sOpKnCaikzsstrk8p1lAtRwA3Yw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
